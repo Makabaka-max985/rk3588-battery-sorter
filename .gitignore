@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keil / MDK generated files
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.hex
+*.lnp
+*.dep
+*.htm
+*.build_log.htm
+*.uvoptx
+*.m8486
+*.log
+JLinkLog.txt
+JLinkSettings.ini
+嵌赛代码/下位机STM32/MDK-ARM/DebugConfig/
+嵌赛代码/下位机STM32/MDK-ARM/qiansai/
